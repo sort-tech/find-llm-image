@@ -1,5 +1,6 @@
 # 내부 문서 — 공개 저장소에서 제외
-docs/
+docs/*
+!docs/ai_image_detection_design_guide.md
 .DS_Store
 __pycache__/
 aidetect/.venv

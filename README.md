@@ -2,6 +2,7 @@
 
 AI 생성 이미지 탐지 파이프라인 연구용 저장소.
 
+- [docs/ai_image_detection_design_guide.md](docs/ai_image_detection_design_guide.md) — 탐지 파이프라인 설계 가이드
 - [aidetect/](aidetect/) — 계층형 하이브리드 탐지 파이프라인(C2PA → 전처리/라우팅 → 앙상블 추론 → 보정·3단계 판정) 프로토타입과 Apple Silicon(MPS) 스모크 테스트 결과
 
 ## 사용 모델 / 라이선스
