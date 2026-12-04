@@ -1,0 +1,17 @@
+torch
+torchvision
+transformers>=5
+sentence-transformers
+timm
+peft
+safetensors
+pillow
+numpy
+scikit-learn
+c2pa-python
+huggingface_hub
+opencv-python-headless
+# TruFor wrapper
+yacs
+matplotlib
+tqdm

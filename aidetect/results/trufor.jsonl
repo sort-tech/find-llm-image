@@ -1,0 +1,7 @@
+{"file": "C.jpg", "trufor_score": 0.3153, "heat_mean": 0.2776, "latency_ms": 2861, "size": [2048, 1365]}
+{"file": "docci_025ba0ed.jpg", "trufor_score": 0.0731, "heat_mean": 0.0206, "latency_ms": 2750, "size": [2048, 1536]}
+{"file": "imagenet_0b721f2c.jpg", "trufor_score": 0.4406, "heat_mean": 0.058, "latency_ms": 1384, "size": [500, 375]}
+{"file": "reddit_14072c04.jpg", "trufor_score": 0.5215, "heat_mean": 0.0749, "latency_ms": 1065, "size": [720, 1280]}
+{"file": "reddit_1a543a83.jpg", "trufor_score": 0.8303, "heat_mean": 0.4216, "latency_ms": 1052, "size": [1080, 1080]}
+{"file": "veo-3_5466a975.jpg", "trufor_score": 0.0695, "heat_mean": 0.0417, "latency_ms": 504, "size": [720, 1280]}
+{"file": "veo-3_74a6f56c.jpg", "trufor_score": 0.8619, "heat_mean": 0.243, "latency_ms": 504, "size": [720, 1280]}

@@ -1,0 +1,11 @@
+# 내부 문서 — 공개 저장소에서 제외
+docs/
+.DS_Store
+__pycache__/
+aidetect/.venv/
+aidetect/models/
+aidetect/trufor/
+aidetect/samples*/
+aidetect/trufor_out/
+aidetect/*.jsonl
+aidetect/*.log
