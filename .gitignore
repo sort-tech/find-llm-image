@@ -2,10 +2,10 @@
 docs/
 .DS_Store
 __pycache__/
-aidetect/.venv/
-aidetect/models/
-aidetect/trufor/
-aidetect/samples*/
-aidetect/trufor_out/
+aidetect/.venv
+aidetect/models
+aidetect/trufor
+aidetect/samples*
+aidetect/trufor_out
 aidetect/*.jsonl
 aidetect/*.log
